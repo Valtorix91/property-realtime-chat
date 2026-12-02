@@ -1,6 +1,6 @@
 # Maintenance chat for a property team
 
-I put this small service together while helping some property managers with a side project. The useful pattern is one room per building: tenants post a maintenance request, managers reply, and the same stream can also carry document or inspection reminders. Getting the request boundary and a first runnable flow took an evening.
+I built this small service while wiring a side project for property managers. The useful shape is a room per building: tenants can post a maintenance request, managers can answer, and the same stream can carry document or inspection reminders. It took an evening to get the request boundary and the first runnable flow in place.
 
 ## The slice I shipped
 
